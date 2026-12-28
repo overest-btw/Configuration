@@ -1,4 +1,4 @@
-# NixOS(with flakes) + Umbriel + Noctalia
+# NixOS (with flakes) + Umbriel + Noctalia
 
 just my configuration
 
@@ -45,13 +45,12 @@ just my configuration
 └── README.MD
 ```
 
-## Get start
+## Getting started
 
 ```git clone this_repo_url```
 
-```nix flake update --flake path```
+```sudo nixos-rebuild switch --flake /home/overest/nixos-config#overest```
 
-```sudo nixos-rebuild switch --flake path#username```
+```chmod +x nixos-config/dotfile/install.sh```
 
-```chmod +x path/dotfile/install.sh```
-```./path/dotfile/install.sh```
+```./nixos-config/dotfile/install.sh```

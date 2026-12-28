@@ -7,7 +7,6 @@
       ./packages.nix
   ];
 
-
   boot.loader = {
     systemd-boot.enable = true;
     efi.canTouchEfiVariables = true;
@@ -41,18 +40,15 @@
     };
   };
 
-
   networking = {
     hostName = "nixos";
     wireless.enable = true;
     networkmanager.enable = true;
   };
 
-
   time.timeZone = "Asia/Yekaterinburg";
   i18n.defaultLocale = "en_US.UTF-8";
   console.keyMap = "us";
-
 
   users.users.overest = {
     isNormalUser = true;
@@ -72,13 +68,12 @@
     };
   };
 
-programs.bash = {
-  promptInit = ''
-    PS1='\[\e[1;32m\]\u\[\e[0m\] in \[\e[1;34m\]\w\[\e[0m\] \[\e[1;35m\]❯\[\e[0m\] '
-  '';
-  blesh.enable = true;
-};
-
+  programs.bash = {
+    promptInit = ''
+      PS1='\[\e[1;32m\]\u\[\e[0m\] in \[\e[1;34m\]\w\[\e[0m\] \[\e[1;35m\]❯\[\e[0m\] '
+    '';
+    blesh.enable = true;
+  };
 
   hardware.bluetooth.enable = true;
   
