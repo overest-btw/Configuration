@@ -1,0 +1,210 @@
+[bar]
+order = [ "top_bar" ]
+
+    [bar.top_bar]
+    compositor_blur = false
+    concave_edge_corners = false
+    end = [ "tray", "sep", "keyboard_layout", "volume", "battery", "sep", "session" ]
+    font_weight = 600
+    margin_ends = 0
+    padding = 4
+    radius = 0
+    shadow = false
+    start = [ "workspaces" ]
+    thickness = 20
+
+[calendar]
+
+[control_center]
+hidden_tabs = [ "monitor", "weather", "notifications", "screen-time" ]
+shortcuts = []
+show_shortcut_labels = false
+width = 800
+
+    [control_center.calendar]
+    show_events_card = false
+
+    [control_center.media]
+    show_visualizer = true
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[idle]
+pre_action_fade_seconds = 0
+
+[lockscreen]
+blur_intensity = 0.7
+tint_intensity = 0.4
+transition = [ "zoom" ]
+transition_duration = 1000
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@Virtual-1", "lockscreen-widget-0000000000000001" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@Virtual-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 768.0
+    cy = 741.0
+    output = "Virtual-1"
+    placement_height = 960.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@Virtual-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.0
+        background_radius = 0.0
+        center_password_text = true
+        input_opacity = 0.6
+        input_radius = 0.0
+        layout = "compact"
+        show_caps_lock = false
+        show_keyboard_layout = false
+        show_login_button = false
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = false
+        show_session_buttons = false
+        show_unlock_hint = false
+        show_weather = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 192.0
+    box_width = 312.0
+    cx = 768.0
+    cy = 448.0
+    output = "Virtual-1"
+    placement_height = 960.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background_opacity = 0.0
+        background_padding = 0
+        background_radius = 0
+        clock_style = "digital"
+        color = "on_surface"
+        font_family = "GoMono Nerd Font"
+        format = "{:%H:%M}"
+
+[notification]
+background_opacity = 0.9999999776482582
+border = false
+border_width = 0.5
+enable_daemon = false
+position = "top_right"
+
+[osd]
+enabled = false
+
+    [osd.kinds]
+    keyboard_layout = false
+
+[shell]
+corner_radius_scale = 0.0
+font_family = "GoMono Nerd Font"
+lang = "ru"
+settings_expand_all_groups = true
+settings_show_advanced = false
+
+    [shell.launcher]
+    categories = false
+    layout = "simple"
+
+    [shell.panel]
+    control_center_placement = "floating"
+    control_center_position = "center"
+    session_placement = "floating"
+    session_position = "center"
+
+    [shell.screenshot]
+    append_mode_suffix = false
+    directory = "/home/overest/Pictures/Screenshots"
+
+    [[shell.session.actions]]
+    action = "lock"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "1"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "logout"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "2"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    countdown_seconds = 0.0
+    enabled = false
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "4"
+    variant = "destructive"
+
+[theme]
+builtin = "Ayu"
+custom_palette = "AyuMirage"
+mode = "dark"
+source = "custom"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "umbriel" ]
+    community_ids = []
+    enable_builtin_templates = true
+    enable_community_templates = false
+
+[wallpaper.default]
+path = "/home/overest/Pictures/Wallpapers/wallhaven-xew21l.jpg"
+
+[wallpaper.last]
+path = "/home/overest/Pictures/Wallpapers/wallhaven-xew21l.jpg"
+
+[wallpaper.monitors.Virtual-1]
+path = "/home/overest/Pictures/Wallpapers/wallhaven-xew21l.jpg"
+
+[weather]
+enabled = false
+
+[widget.clock]
+format = "{:%H:%M:%S}"
+
+[widget.sep]
+length = 12
+type = "spacer"
+
+[widget.workspaces]
+style = "minimal"

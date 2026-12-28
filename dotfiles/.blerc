@@ -1,0 +1,2 @@
+bleopt highlight_syntax=
+ble-face -s auto_complete fg=#707A8C

@@ -1,0 +1,20 @@
+
+[general]
+import = [
+    # "~/.config/alacritty/themes/ayu-mirage.toml",
+    "~/.config/alacritty/themes/noctalia.toml",
+]
+
+[font]
+normal = { family = "GoMono Nerd Font", style = "Regular" }
+size = 14 
+
+# [window]
+# dynamic_padding = false
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+
+
+[window.padding]
+y = 10
+x = 5

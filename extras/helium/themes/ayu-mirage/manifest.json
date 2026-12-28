@@ -1,0 +1,95 @@
+{
+  "manifest_version": 3,
+  "name": "Ayu Mirage",
+  "description": "A quiet blue-grey theme for Helium and Chrome with amber active tab text. Inspired by Ayu Mirage.",
+  "version": "1.0.0",
+  "theme": {
+    "colors": {
+      "frame": [
+        31,
+        36,
+        48
+      ],
+      "background_tab": [
+        31,
+        36,
+        48
+      ],
+      "ntp_background": [
+        31,
+        36,
+        48
+      ],
+      "frame_inactive": [
+        25,
+        30,
+        42
+      ],
+      "background_tab_inactive": [
+        25,
+        30,
+        42
+      ],
+      "omnibox_background": [
+        25,
+        30,
+        42
+      ],
+      "toolbar": [
+        36,
+        41,
+        54
+      ],
+      "tab_text": [
+        255,
+        204,
+        102
+      ],
+      "ntp_header": [
+        255,
+        204,
+        102
+      ],
+      "toolbar_text": [
+        204,
+        202,
+        194
+      ],
+      "bookmark_text": [
+        204,
+        202,
+        194
+      ],
+      "omnibox_text": [
+        204,
+        202,
+        194
+      ],
+      "ntp_text": [
+        204,
+        202,
+        194
+      ],
+      "toolbar_button_icon": [
+        184,
+        207,
+        230
+      ],
+      "tab_background_text": [
+        166,
+        172,
+        185
+      ],
+      "tab_background_text_inactive": [
+        166,
+        172,
+        185
+      ],
+      "ntp_link": [
+        115,
+        208,
+        255
+      ]
+    }
+  }
+}

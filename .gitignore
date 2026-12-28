@@ -1,0 +1,18 @@
+# Nix build outputs
+/result
+/result-*
+
+# Browser cache
+Cached Theme.pak
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+/secrets/
