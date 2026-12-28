@@ -53,3 +53,5 @@ just my configuration
 
 ```sudo nixos-rebuild switch --flake path#username```
 
+```chmod +x path/dotfile/install.sh```
+```./path/dotfile/install.sh```
