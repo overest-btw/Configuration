@@ -67,7 +67,7 @@
 
     shellAliases = {
       update = "nix flake update --flake /home/overest/Configuration";
-      rebuild = "sudo nixos-rebuild switch --flake /home/overest/Configuration#overest --max-jobs 1 --cores 4";
+      rebuild = "sudo nixos-rebuild switch --flake /home/overest/Configuration#overest";
       ff = "fastfetch -c examples/13";
     };
   };
