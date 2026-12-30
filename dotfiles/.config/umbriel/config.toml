@@ -31,9 +31,10 @@ lid_open = "umbriel msg output-enable Virtual-1"
 
 
 [output.Virtual-1]
-mode = "1920x1200@60"
+#mode = "1920x1200@60"
+mode = "2560x1600@60"
 position = [0, 0]
-scale = 1.25
+scale = 1.5
 min_workspaces = 6
 
 
