@@ -99,12 +99,12 @@ freeze_screen = true
 "Mod+Up" = "window-focus-up"
 "Mod+Right" = "window-focus-right"
 
-"Mod+Tab" = "window-focus-next"
 "Mod+Shift+Left" = "column-move-left"
 "Mod+Shift+Right" = "column-move-right"
-"Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+Up" = "window-move-up"
 
+"Mod+Tab" = "window-focus-next"
+"Mod+Ctrl+Down" = "window-move-down"
+"Mod+Ctrl+Up" = "window-move-up"
 "Mod+Ctrl+Left"  = "window-move-left"
 "Mod+Ctrl+Right" = "window-move-right"
 
@@ -119,6 +119,7 @@ freeze_screen = true
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
 "Mod+Minus" = "window-modify-primary-extent -0.04"
 "Mod+Equal" = "window-modify-primary-extent +0.04"
+"Mod+0" = "window-set-primary-extent 0.5"
 "Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
 "Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
 "Mod+Comma" = "window-consume-left"
